@@ -1,4 +1,6 @@
-FastGRT: Accelerating Training of 3D Gaussian Ray Tracing
+# FastGRT: Accelerating Training of 3D Gaussian Ray Tracing 
+
+[Paper](https://arxiv.org/abs/2611.11586)
 
 ## TODO
 - [x] Release Vulkan ray tracer and training code
